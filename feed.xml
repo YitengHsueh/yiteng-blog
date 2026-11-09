@@ -5,8 +5,17 @@
         <link>https://ytxue.netlify.app/</link>
         <description>记录技术成长，分享摄影、黑胶音乐、消费电子与环球旅行的生活故事。</description>
         <language>zh-cn</language>
-        <lastBuildDate>Sat, 07 Nov 2026 08:00:00 +0800</lastBuildDate>
+        <lastBuildDate>Sun, 08 Nov 2026 08:00:00 +0800</lastBuildDate>
         <atom:link href="https://ytxue.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
+
+        <item>
+            <title>科技日报 036：一块动力电池从出厂到报废，2027 年起一码可查</title>
+            <link>https://ytxue.netlify.app/issue-036.html</link>
+            <guid>https://ytxue.netlify.app/issue-036.html</guid>
+            <pubDate>Sun, 08 Nov 2026 08:00:00 +0800</pubDate>
+            <category>科技日报</category>
+            <description>一块动力电池从车上拆下来，之后去哪了？过去这个问题很难回答。回收商收走、转手、拆解、提炼，中间经过几道手，谁也说不清。（本期另有：淘宝开源 0.3B 端侧模型，手机离线跑 350 token/s；三星把计算塞进内存，有效带宽最高 8 倍；广州两场展会，机器人在排队等上岗）</description>
+        </item>
 
         <item>
             <title>科技日报 035：三季度 DRAM 营收增 369%，出货量仅增 4%</title>
