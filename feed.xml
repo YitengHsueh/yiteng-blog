@@ -5,8 +5,17 @@
         <link>https://ytxue.netlify.app/</link>
         <description>记录技术成长，分享摄影、黑胶音乐、消费电子与环球旅行的生活故事。</description>
         <language>zh-cn</language>
-        <lastBuildDate>Sun, 08 Nov 2026 08:00:00 +0800</lastBuildDate>
+        <lastBuildDate>Sat, 14 Nov 2026 08:00:00 +0800</lastBuildDate>
         <atom:link href="https://ytxue.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
+
+        <item>
+            <title>科技日报 038：整机只占四成，剩下六成花在机器之外</title>
+            <link>https://ytxue.netlify.app/issue-038.html</link>
+            <guid>https://ytxue.netlify.app/issue-038.html</guid>
+            <pubDate>Sat, 14 Nov 2026 08:00:00 +0800</pubDate>
+            <category>科技日报</category>
+            <description>中国信通院和清华大学今年 10 月联合发布的《具身智能发展报告（2026 年）》，第一次给出了整机的总拥有成本口径。机器本身只占四成到六成，剩下的是维护、调试、（本期另有：一亿个决策变量，算出一条不用进口石油的路；科技速览 12 条，从最冷的原子到最大的机柜）</description>
+        </item>
 
         <item>
             <title>科技日报 036：一块动力电池从出厂到报废，2027 年起一码可查</title>
