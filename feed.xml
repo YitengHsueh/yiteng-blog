@@ -5,8 +5,17 @@
         <link>https://ytxue.netlify.app/</link>
         <description>记录技术成长，分享摄影、黑胶音乐、消费电子与环球旅行的生活故事。</description>
         <language>zh-cn</language>
-        <lastBuildDate>Sat, 14 Nov 2026 08:00:00 +0800</lastBuildDate>
+        <lastBuildDate>Fri, 20 Nov 2026 08:00:00 +0800</lastBuildDate>
         <atom:link href="https://ytxue.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
+
+        <item>
+            <title>科技日报 039：权重能下载，商用要看第 10 条</title>
+            <link>https://ytxue.netlify.app/issue-039.html</link>
+            <guid>https://ytxue.netlify.app/issue-039.html</guid>
+            <pubDate>Fri, 20 Nov 2026 08:00:00 +0800</pubDate>
+            <category>科技日报</category>
+            <description>11 月 16 日腾讯在 API 里发布 Hy4 flash，18 日权重上线。仓库里 148 个文件，FP8 和基础版都在，任何人都能下。（本期另有：机器人有多聪明，现在有一张表；科技速览 12 条，从晶格里的氢到产线上的手）</description>
+        </item>
 
         <item>
             <title>科技日报 038：整机只占四成，剩下六成花在机器之外</title>
