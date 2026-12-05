@@ -5,8 +5,17 @@
         <link>https://ytxue.netlify.app/</link>
         <description>记录技术成长，分享摄影、黑胶音乐、消费电子与环球旅行的生活故事。</description>
         <language>zh-cn</language>
-        <lastBuildDate>Fri, 20 Nov 2026 08:00:00 +0800</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 08:00:00 +0800</lastBuildDate>
         <atom:link href="https://ytxue.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
+
+        <item>
+            <title>科技日报 040：匿名一周，它把成本账改了</title>
+            <link>https://ytxue.netlify.app/issue-040.html</link>
+            <guid>https://ytxue.netlify.app/issue-040.html</guid>
+            <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+            <category>科技日报</category>
+            <description>11 月 24 日凌晨，一个叫 HungerG 的模型无声无息挂上 OpenCode 和 Qoder 国际版。限时免费，没有技术报告，没有厂商署名。（本期另有：芯片造出来了，交付还在门口；科技速览 12 条，从核光钟到五百个光子）</description>
+        </item>
 
         <item>
             <title>科技日报 039：权重能下载，商用要看第 10 条</title>
