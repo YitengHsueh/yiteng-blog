@@ -5,8 +5,17 @@
         <link>https://ytxue.netlify.app/</link>
         <description>记录技术成长，分享摄影、黑胶音乐、消费电子与环球旅行的生活故事。</description>
         <language>zh-cn</language>
-        <lastBuildDate>Wed, 02 Dec 2026 08:00:00 +0800</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 08:00:00 +0800</lastBuildDate>
         <atom:link href="https://ytxue.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
+
+        <item>
+            <title>科技日报 041：六万四，买到的是一套 L2</title>
+            <link>https://ytxue.netlify.app/issue-041.html</link>
+            <guid>https://ytxue.netlify.app/issue-041.html</guid>
+            <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+            <category>科技日报</category>
+            <description>12 月 4 日傍晚，郑州有车主收到了车机更新提示。版本号 2026.26.300.12，另有一部分车辆是 2026.14.300.5。（本期另有：十三万的车，配了颗激光雷达；科技速览 14 条，从魔角石墨烯到 264 克的头显）</description>
+        </item>
 
         <item>
             <title>科技日报 040：匿名一周，它把成本账改了</title>
