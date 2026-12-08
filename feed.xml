@@ -5,8 +5,17 @@
         <link>https://ytxue.netlify.app/</link>
         <description>记录技术成长，分享摄影、黑胶音乐、消费电子与环球旅行的生活故事。</description>
         <language>zh-cn</language>
-        <lastBuildDate>Sun, 06 Dec 2026 08:00:00 +0800</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 08:00:00 +0800</lastBuildDate>
         <atom:link href="https://ytxue.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
+
+        <item>
+            <title>科技日报 042：均价跌了一成，两个市场各走各的</title>
+            <link>https://ytxue.netlify.app/issue-042.html</link>
+            <guid>https://ytxue.netlify.app/issue-042.html</guid>
+            <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+            <category>科技日报</category>
+            <description>12 月 4 日，半导体研究机构 SemiAnalysis 发了一条数据。英伟达 B300 和 GB300 的显卡租赁合同价格，11 月环比下降 10%。多数合（本期另有：新芯片先给机器人，车往后排；科技速览 12 条，从 107 个比特到偏心率 0.99 的双星）</description>
+        </item>
 
         <item>
             <title>科技日报 041：六万四，买到的是一套 L2</title>
