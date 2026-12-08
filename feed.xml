@@ -5,8 +5,17 @@
         <link>https://ytxue.netlify.app/</link>
         <description>记录技术成长，分享摄影、黑胶音乐、消费电子与环球旅行的生活故事。</description>
         <language>zh-cn</language>
-        <lastBuildDate>Mon, 07 Dec 2026 08:00:00 +0800</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 08:00:00 +0800</lastBuildDate>
         <atom:link href="https://ytxue.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
+
+        <item>
+            <title>科技日报 043：二十二小时，一间厅要顶住什么</title>
+            <link>https://ytxue.netlify.app/issue-043.html</link>
+            <guid>https://ytxue.netlify.app/issue-043.html</guid>
+            <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+            <category>科技日报</category>
+            <description>12 月 9 日，澳航悉尼国际贵宾厅开门。营业面积近 3600 平方米。近 3600 平方米，澳航称，约 600 个座位，比原来的厅多出三成以上。（本期另有：苹果的 AI，借了个本地大脑；科技速览 12 条，从一颗胶球到一间贵宾厅）</description>
+        </item>
 
         <item>
             <title>科技日报 042：均价跌了一成，两个市场各走各的</title>
